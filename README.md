@@ -1,6 +1,6 @@
 # FIX Controle Redragon Harrow Pro G808
 
-![FIX Controle Redragon Harrow Pro G808](controle-g808.png)
+![FIX Controle Redragon Harrow Pro G808](G808%20Harrow%20Pro.jpg)
 
 ## Descrição
 Este pacote foi criado para ajudar os usuários do controle **Redragon Harrow Pro G808** no Linux a travar o funcionamento exclusivamente no **modo Xbox 360 (XInput)**.
