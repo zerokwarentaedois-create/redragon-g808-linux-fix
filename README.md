@@ -1,28 +1,18 @@
 # FIX Controle Redragon Harrow Pro G808
 
-![FIX Controle Redragon Harrow Pro G808](G808%20Harrow%20Pro.jpg)
+![Controle Redragon Harrow Pro G808](controle-g808.jpg)
 
 ## Descrição
-Este pacote foi criado para ajudar os usuários do controle **Redragon Harrow Pro G808** no Linux a travar o funcionamento exclusivamente no **modo Xbox 360 (XInput)**.
+Pacote criado para ajudar usuários do **Redragon Harrow Pro G808** no Linux a travar o controle no **modo Xbox 360 (XInput)**, evitando desconfigurações após atualizações.
 
-Isso evita que o controle entre no modo genérico de PS3 (`SHANWAN PS3/PC Gamepad`) e se desconfigure sozinho a cada atualização do sistema ou do kernel, garantindo compatibilidade imediata na Steam, RetroArch e em outros jogos.
+### Resultado na Steam
+![Print da Steam](steam-xinput.jpg)
 
-## Como Instalar (Arch Linux, Ubuntu, Mint, Fedora, SteamOS)
+## Instalação Rápida
 ```bash
 git clone https://github.com
-cd redragon-g808-linux-fix
-chmod +x install.sh
-./install.sh
+cd redragon-g808-linux-fix && chmod +x install.sh && ./install.sh
 ```
-
-### Instalação via pacote no Arch Linux (`makepkg`)
-```bash
-makepkg -si
-```
-
-## Dica de Uso
-Caso o controle já tenha iniciado em modo DirectInput/PS3 antes de instalar o fix:
-* Segure o botão central **Redragon (Home)** por **5 segundos** até os LEDs alternarem para o modo **Xbox 360 (XInput)**.
 
 ## Créditos
-Criado e disponibilizado por **Zero Kwarenta e Dois** ([@zerokwarentaedois-create](https://github.com)).
+Criado por **Zero Kwarenta e Dois** ([@zerokwarentaedois-create](https://github.com)).
