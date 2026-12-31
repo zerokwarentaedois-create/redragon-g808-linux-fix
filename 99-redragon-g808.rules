@@ -1,0 +1,4 @@
+# FIX Controle Redragon Harrow Pro G808 (SHANWAN 2563:0575 / XInput 045e:028e)
+# Forca o modo XInput (Xbox 360) via driver xpad no Linux
+ACTION=="add", SUBSYSTEM=="usb", ATTRS{idVendor}=="2563", ATTRS{idProduct}=="0575", RUN+="/usr/bin/env modprobe xpad", RUN+="/bin/sh -c 'echo 2563 0575 > /sys/bus/usb/drivers/xpad/new_id'"
+ACTION=="add", SUBSYSTEM=="usb", ATTRS{idVendor}=="045e", ATTRS{idProduct}=="028e", RUN+="/usr/bin/env modprobe xpad"
