@@ -19,9 +19,7 @@ cd redragon-g808-linux-fix && chmod +x install.sh && ./install.sh
 makepkg -si
 ```
 
-## Dica de Uso
-Caso o controle já tenha iniciado em modo DirectInput/PS3 antes de instalar o fix:
-* Segure o botão central **Redragon (Home)** por **5 segundos** até os LEDs alternarem para o modo **Xbox 360 (XInput)**.
+## Dica de Uso (tem modelos que não troca para o modo XInput pelo botão home). foi o meu caso, é a cada atualização bugava o controle porque iniciava en modo PS3 direto... então eu pesquisei muito sobre o chip e vi essa solução... só instalar e reiniciar... 
 
 ## Créditos
 Criado e disponibilizado por **Zero Kwarenta e Dois** ([@zerokwarentaedois-create](https://github.com/zerokwarentaedois-create)).
